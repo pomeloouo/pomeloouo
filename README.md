@@ -31,9 +31,9 @@
 
 ## 技術
 
-**程式**：C#／.NET、WPF、JavaScript、Node.js、Vue、Three.js、OpenCV、C++
-**領域**：機械手臂整合、棧板堆疊規劃、機器視覺、點雲掃描、自動化專案管理
-**工具**：SolidWorks、Git
+- **程式**：C#／.NET、WPF、JavaScript、Node.js、Vue、Three.js、OpenCV、C++
+- **領域**：機械手臂整合、棧板堆疊規劃、機器視覺、點雲掃描、自動化專案管理
+- **工具**：SolidWorks、Git
 
 ## 學歷與證照
 
