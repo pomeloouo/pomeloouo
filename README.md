@@ -25,7 +25,7 @@
 | [預鑄小樑自主檢查系統](https://pomeloouo.github.io/project/precast.html) | 數位捲尺量完按一下，數值直接填進檢查表、依允差自動判定並跳下一格 | JavaScript、單一 HTML、離線可用 |
 | [機械手臂洗車系統](https://pomeloouo.github.io/project/lidar.html) | 用 2D 線雷射加線性馬達掃出車體 3D 點雲，算出雙手臂噴塗路徑；附線上點雲模擬器 | C#、WPF、HelixToolkit、Three.js |
 | [9PIN 插入機 3D 模型](https://pomeloouo.github.io/project/9PIN_3D.html) | 把提案階段的機構構想做成可旋轉、拆解、逐步播放的 3D 模型 | Three.js |
-| [禾鉅事業官網](https://pomeloouo.github.io/hg/main.html) | 直接讀取雲端硬碟上的試算表，同事照原本方式更新，網站自動同步 | HTML、JavaScript、Google Sheets |
+| [小柚事業官網](https://pomeloouo.github.io/hg/main.html) | 直接讀取雲端硬碟上的試算表，同事照原本方式更新，網站自動同步 | HTML、JavaScript、Google Sheets |
 
 另外參與 10 件以上自動化提案，涵蓋食品包裝、水泥製管、塑膠射出、醫療器材、連接器組裝等產業，從需求訪談、規格、報價到驗收。
 
